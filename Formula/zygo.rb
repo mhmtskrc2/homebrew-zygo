@@ -14,28 +14,28 @@
 class Zygo < Formula
   desc "Daemonless, rootless warm sandbox runtime with Docker's ergonomics"
   homepage "https://github.com/mhmtskrc2/zygo"
-  version "0.2.1"
+  version "0.2.2"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/mhmtskrc2/zygo/releases/download/v0.2.1/zygo-aarch64-apple-darwin.tar.gz"
-      sha256 "8d77bef769b8b00483d15578c2901fa56c443f8c017bd2c99371f2326bcbd0de"
+      url "https://github.com/mhmtskrc2/zygo/releases/download/v0.2.2/zygo-aarch64-apple-darwin.tar.gz"
+      sha256 "67f289f4bff5e28880cf8f5c1edc5fda111280274ffbc022d4d733cea88b6edd"
     end
     on_intel do
-      url "https://github.com/mhmtskrc2/zygo/releases/download/v0.2.1/zygo-x86_64-apple-darwin.tar.gz"
-      sha256 "333cd4057f305ed37f4c66dcb1cb0fa4fd7ac42387443591c50defc814f022c7"
+      url "https://github.com/mhmtskrc2/zygo/releases/download/v0.2.2/zygo-x86_64-apple-darwin.tar.gz"
+      sha256 "3c37160ffb19db4569a5b75a40b3f6ba531f78d5a0edd2cc66ff219f40e2bfdb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mhmtskrc2/zygo/releases/download/v0.2.1/zygo-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "25013dfe7badc2486421a1808c43409cd57bce2f16f79c844452b746a05a97fe"
+      url "https://github.com/mhmtskrc2/zygo/releases/download/v0.2.2/zygo-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "c773bd7d00289d0c911ac72c24dff7de1c7e2b7991e25b56d8911d15fb362192"
     end
     on_intel do
-      url "https://github.com/mhmtskrc2/zygo/releases/download/v0.2.1/zygo-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "abf660d6ac781b6818b35546c8c36ad3104d015e603b668766a4d7bd688fed0b"
+      url "https://github.com/mhmtskrc2/zygo/releases/download/v0.2.2/zygo-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "21730e64d4bcd54cd3bbf136d81297a30df4ef131d4c2a2fa69da91cfc1f8116"
     end
   end
 
